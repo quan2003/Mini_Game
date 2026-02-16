@@ -1,0 +1,286 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vòng Quay Lì Xì May Mắn 🧧</title>
+    <meta
+      name="description"
+      content="Vòng quay lì xì may mắn - Chúc mừng năm mới! Quay ngay để nhận lì xì Tết."
+    />
+
+    <!-- ==================== CSS ==================== -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==================== HTML ==================== -->
+
+    <!-- ===== SCENE 1 – Envelope Appears ===== -->
+    <div class="scene-1" id="scene1" onclick="openEnvelope()">
+      <!-- Cherry blossom petals -->
+      <div class="petals-container" id="petalsContainer"></div>
+
+      <div class="envelope-glow"></div>
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope-flap" id="envelopeFlap"></div>
+        <div class="envelope-body">
+          <div class="envelope-gold-trim"></div>
+        </div>
+        <!-- Letter paper that slides out -->
+        <div class="letter-paper" id="letterPaper">
+          <div class="letter-paper-inner">
+            💕<br>Có gì đó<br>cho em...
+          </div>
+        </div>
+      </div>
+      <div class="scene-1-text">Anh có một điều muốn nói với em…</div>
+      <div class="scene-1-hint">Chạm vào bao lì xì nhé 💕</div>
+    </div>
+
+    <!-- ===== SCENE 3 – Love Letter ===== -->
+    <div class="scene-3" id="scene3">
+      <div class="floating-hearts" id="floatingHearts"></div>
+      <div class="letter-card" id="letterCard">
+        <div class="letter-decoration-top">🌸 💕 🌸</div>
+        <div class="letter-greeting">Gửi cô gái của anh 💕</div>
+        <div class="letter-body">
+          <span class="letter-line">Tính đến hôm nay…</span>
+          <span class="letter-line">chúng ta đã cùng nhau đi qua <span class="letter-highlight">1177 ngày.</span></span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">1177 ngày không phải là một con số nhỏ.</span>
+          <span class="letter-line">Đó là 1177 lần anh thức dậy và biết rằng</span>
+          <span class="letter-line">mình có <span class="letter-highlight">một người để thương.</span></span>
+          <span class="letter-line">1177 lần thế giới ngoài kia có thể ồn ào,</span>
+          <span class="letter-line">nhưng anh vẫn có em ở bên.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Và năm nay…</span>
+          <span class="letter-line">đã là <span class="letter-highlight">năm thứ 4</span> chúng ta cùng đón năm mới cạnh nhau.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Thời gian trôi nhanh thật.</span>
+          <span class="letter-line">Mới ngày nào còn ngại ngùng,</span>
+          <span class="letter-line">mà bây giờ anh đã quen với việc</span>
+          <span class="letter-line">có em trong mọi dự định của tương lai.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Anh không cần lì xì lớn,</span>
+          <span class="letter-line">không cần điều gì quá phô trương.</span>
+          <span class="letter-line">Chỉ cần mỗi năm,</span>
+          <span class="letter-line"><span class="letter-highlight">người đứng cạnh anh vẫn là em.</span></span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Cảm ơn em vì đã cùng anh đi qua những ngày vui,</span>
+          <span class="letter-line">cả những ngày mệt mỏi.</span>
+          <span class="letter-line">Cảm ơn em vì đã chọn ở lại,</span>
+          <span class="letter-line">dù anh không phải lúc nào cũng hoàn hảo.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">1177 ngày qua,</span>
+          <span class="letter-line">em không chỉ là người yêu của anh —</span>
+          <span class="letter-line">em là thói quen,</span>
+          <span class="letter-line">là bình yên,</span>
+          <span class="letter-line">là động lực,</span>
+          <span class="letter-line">và là <span class="letter-highlight">điều may mắn nhất anh có được.</span></span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Và hôm nay…</span>
+          <span class="letter-line">trong năm thứ 4 của chúng ta,</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Anh chuẩn bị một chút <span class="letter-emoji">🎁</span></span>
+          <span class="letter-line">"may mắn" dành riêng cho em.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Nhưng thật ra,</span>
+          <span class="letter-line">phần thưởng lớn nhất trong cuộc đời anh</span>
+          <span class="letter-line">vẫn luôn là được <span class="letter-highlight">nắm tay em</span></span>
+          <span class="letter-line">bước tiếp sang những năm tiếp theo.</span>
+          <span class="letter-line">&nbsp;</span>
+          <span class="letter-line">Nếu 4 năm đã trôi qua nhanh như vậy,</span>
+          <span class="letter-line">thì anh mong…</span>
+          <span class="letter-line"><span class="letter-highlight">40 năm nữa cũng sẽ có em ở bên.</span></span>
+        </div>
+        <div class="letter-signature">Yêu em nhiều hơn hôm qua,<br>nhưng chắc chắn ít hơn ngày mai ❤️</div>
+        <div class="letter-btn-container" id="letterBtnContainer">
+          <button class="letter-open-btn" onclick="openGift()">✨ Mở quà của em ✨</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SCENE 4 – Flash Transition ===== -->
+    <div class="scene-4-flash" id="scene4Flash">
+      <div class="scene-4-text">🎁 Đây là phần thưởng anh dành cho em 💕</div>
+    </div>
+
+    <!-- Background Decorations -->
+    <div class="bg-pattern hidden-initial" id="bgPattern">
+      <div class="lantern">🏮</div>
+      <div class="lantern">🏮</div>
+      <div class="lantern">🧧</div>
+      <div class="lantern">🧧</div>
+      <div class="lantern">🏮</div>
+      <div class="lantern">🧧</div>
+    </div>
+
+    <div class="floating-coins hidden-initial" id="floatingCoins">
+      <div class="coin">🪙</div>
+      <div class="coin">💰</div>
+      <div class="coin">🪙</div>
+      <div class="coin">💰</div>
+      <div class="coin">🪙</div>
+      <div class="coin">💰</div>
+      <div class="coin">🪙</div>
+      <div class="coin">💰</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container hidden-initial" id="mainContainer">
+      <div class="header">
+        <div class="header-emoji">🧧 🎆 🧧</div>
+        <div class="horse-mascot">🐴</div>
+        <h1>Vòng Quay Lì Xì May Mắn</h1>
+        <p>Chúc Mừng Năm Mới 2026 - Năm Bính Ngọ</p>
+      </div>
+
+      <!-- Wheel -->
+      <div class="wheel-container" id="wheelContainer">
+        <div class="wheel-outer-ring"></div>
+        <div class="wheel-lights" id="wheelLights"></div>
+        <div class="wheel-canvas-wrapper">
+          <canvas id="wheelCanvas" width="680" height="680"></canvas>
+        </div>
+        <div class="wheel-center">🧧</div>
+        <div class="wheel-pointer" id="wheelPointer">📍</div>
+      </div>
+
+      <!-- Spin Button -->
+      <button class="spin-btn" id="spinBtn" onclick="spinWheel()">
+        🎰 Quay Ngay
+      </button>
+
+      <div class="footer">
+        <p>🧧 Chúc bạn một năm mới An Khang Thịnh Vượng 🧧</p>
+      </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Firework Canvas -->
+    <canvas id="fireworkCanvas"></canvas>
+
+    <!-- Envelope Rain -->
+    <div class="envelope-rain" id="envelopeRain"></div>
+
+    <!-- Countdown Overlay -->
+    <div class="countdown-overlay" id="countdownOverlay">
+      <div class="countdown-number" id="countdownNumber">3</div>
+      <div class="countdown-label">Chuẩn bị quay...</div>
+    </div>
+
+    <!-- Loading Overlay (removed - replaced by cat story) -->
+
+    <!-- Cat Story Flow (after wheel spin) -->
+    <div class="cat-story-overlay" id="catStoryOverlay">
+      <!-- Slide 1: Prize Amount -->
+      <div class="cat-slide" id="catSlide1">
+        <div class="cat-slide-inner">
+          <div class="cat-slide-emoji">🎊🧧🎊</div>
+          <div class="cat-slide-title">🎉 Chúc mừng em! 🎉</div>
+          <div class="cat-slide-amount" id="catAmount">999.000 VNĐ</div>
+          <div class="cat-slide-sub">Em vừa trúng lì xì may mắn!</div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Surprise + Selfie -->
+      <div class="cat-slide" id="catSlide2">
+        <div class="cat-slide-inner">
+          <div class="cat-slide-surprise">Nhưng khoan đã…</div>
+          <div class="cat-slide-surprise-sub">Em vừa mở khóa một sinh vật còn đáng yêu hơn tiền 😼</div>
+          <div class="cat-slide-photo">
+            <img id="catPhoto1" src="images/selfie.jpg" alt="Boss xinh đẹp" />
+          </div>
+          <div class="cat-slide-caption">Boss xinh thế này mà còn đòi tiền nữa à? 😆</div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Couple photo -->
+      <div class="cat-slide" id="catSlide3">
+        <div class="cat-slide-inner">
+          <div class="cat-slide-photo">
+            <img id="catPhoto2" src="images/ao-dai.jpg" alt="Hai đứa mình" />
+          </div>
+          <div class="cat-slide-caption">
+            Tấm này chứng minh rằng:<br>
+            Boss đã chính thức nhận nuôi một<br>
+            <span class="cat-highlight">"con mèo" hơi cao và đeo kính</span> 🤓
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: Travel photo -->
+      <div class="cat-slide" id="catSlide4">
+        <div class="cat-slide-inner">
+          <div class="cat-slide-photo">
+            <img id="catPhoto3" src="images/dai-noi.jpg" alt="Đi chơi cùng nhau" />
+          </div>
+          <div class="cat-slide-caption">
+            Mèo này tuy không biết bắt chuột…<br>
+            <span class="cat-highlight">nhưng biết dắt Boss đi chơi</span> 😌
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5: Final - System notification -->
+      <div class="cat-slide" id="catSlide5">
+        <div class="cat-slide-inner cat-final">
+          <div class="cat-final-icon">🐾</div>
+          <div class="cat-final-label">Thông báo hệ thống</div>
+          <div class="cat-final-message">
+            Boss đã gia hạn quyền sở hữu<br>
+            <span class="cat-highlight">"Mèo mê Boss"</span><br>
+            thêm 1 năm nữa.
+          </div>
+          <div class="cat-final-status">Trạng thái: <span class="cat-highlight">Vẫn còn rất mê.</span></div>
+          <div class="cat-final-buttons">
+            <button class="cat-btn secondary" id="catBtnRunaway" onclick="resetGame()">Giữ nuôi 😼</button>
+            <button class="cat-btn primary" onclick="catForever()">Nuôi trọn đời 💕</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation dots -->
+      <div class="cat-dots" id="catDots"></div>
+      <!-- Tap hint -->
+      <div class="cat-tap-hint" id="catTapHint">Chạm để tiếp tục 🐾</div>
+    </div>
+
+    <!-- Popup (legacy - hidden) -->
+    <div class="popup-overlay" id="popupOverlay">
+      <div class="popup-card">
+        <div class="popup-emoji">🎊🧧🎊</div>
+        <div class="popup-title">🎉 Chúc Mừng Bạn! 🎉</div>
+        <div class="popup-amount" id="popupAmount">999.000 VNĐ</div>
+        <div class="popup-message">
+          Chúc mừng bạn đã nhận được <strong>999.000 VNĐ</strong> lì xì may
+          mắn!<br />
+          Chúc bạn năm mới Phát Tài Phát Lộc! 🎆
+        </div>
+        <div class="popup-buttons">
+          <button class="popup-btn secondary" onclick="resetGame()">
+            🔄 Quay Lại
+          </button>
+          <button class="popup-btn" onclick="closePopup()">
+            🧧 Nhận Lì Xì
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Music Toggle Button -->
+    <button
+      class="music-toggle hidden-initial"
+      id="musicToggle"
+      onclick="toggleMusic()"
+      title="Bật/Tắt nhạc nền"
+    >
+      🔊
+    </button>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+  </body>
+</html>
